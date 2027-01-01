@@ -55,9 +55,7 @@ Properties sourced from the 3M™ Novec™ 7000 Safety Data Sheet and CoolProp (
 
 * **Experimental Baseline:** Plain copper Novec 7000 boiling curve (Mertens et al.).
 * **Single-Bubble & Nucleate Boiling Correlations:** Fritz correlation (departure diameter), Zuber/Cole (departure frequency), and Rohsenow correlation (HTC).
-* **Hydrodynamic CHF Limit (Zuber):**
-  $$q''_{\text{CHF}} = 0.131 \, \rho_v^{1/2} h_{lv} \left[ \sigma g (\rho_l - \rho_v) \right]^{1/4}$$
-
+* **Hydrodynamic CHF Limit (Zuber):** $q''_{\text{CHF}} = 0.131 \, \rho_v^{1/2} h_{lv} \left[ \sigma g (\rho_l - \rho_v) \right]^{1/4}$
 ---
 
 
